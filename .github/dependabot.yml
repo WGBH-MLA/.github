@@ -12,3 +12,15 @@ updates:
     prefix: ⬆
   labels:
   - maintenance 🔧
+# workflow-templates
+- package-ecosystem: github-actions
+  directory: workflow-templates
+  schedule:
+    interval: weekly
+    day: wednesday
+    time: '06:00'
+    timezone: US/Eastern
+  commit-message:
+    prefix: ⬆
+  labels:
+  - maintenance 🔧
